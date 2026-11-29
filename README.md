@@ -8,6 +8,7 @@
 ![Kotlin](https://img.shields.io/badge/Kotlin-2.4-7F52FF?logo=kotlin&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-Brush%20%2B%20wgpu-000000?logo=rust)
 ![Status](https://img.shields.io/badge/status-research%20software%20%C2%B7%20v0.6.1-orange)
+[![Download APK](https://img.shields.io/github/v/release/joe4causality/SasyaMetric?label=download%20APK&logo=android)](https://github.com/joe4causality/SasyaMetric/releases/latest)
 
 <img src="docs/icon/sasyametric_icon_512.png" width="112" align="right" alt="SasyaMetric icon: a peacock feather made of crops">
 
@@ -17,10 +18,15 @@
 |:---:|:---:|:---:|:---:|
 | <img src="docs/play/graphics/phone_01_04_capture_ready.png" width="190" alt="Capture screen with the coverage ring"> | <img src="docs/play/graphics/phone_03_16_viewer_scaled.png" width="190" alt="3D viewer with two picked points on a ruler"> | <img src="docs/play/graphics/phone_04_20_seg_lasso.png" width="190" alt="Lasso segmentation in the 3D view"> | <img src="docs/play/graphics/phone_06_22_traits_top.png" width="190" alt="Trait table by category"> |
 
+## Download
+
+**[Download the latest APK from Releases](https://github.com/joe4causality/SasyaMetric/releases/latest)** (about 160 MB) and open it on the phone. You need Android 11 or later on an [ARCore-supported phone](https://developers.google.com/ar/devices); the app was tested on a Google Pixel 9. It installs as **SasyaMetric (test)** (package `com.sasyametric.app.test`), so it can sit next to a future Google Play version. Step-by-step installation and the file's SHA-256 checksum are in the release notes. To build the app yourself, see [Build from source](#build-from-source).
+
 ---
 
 ## Contents
 
+- [Download](#download)
 - [What it does](#what-it-does)
 - [Why SasyaMetric](#why-sasyametric)
 - [How it works](#how-it-works)
@@ -248,6 +254,7 @@ Python and shell tools in [`tools/`](tools) reproduce or check each step on a PC
 | `ply_info.py` | Summarise and compare 3DGS PLY files |
 | `build_android.sh`, `build_quest.sh`, `build_release.sh`, `build_train_native.sh` | Builds (logs go to `data/build_logs/`) |
 | `video/`, `icon/`, `play_graphics.py` | Help videos, app icon and Google Play graphics |
+| `publish_github.sh`, `release_apk_github.sh` | Publish the source code, and the test APK as a GitHub Release |
 
 ## Repository layout
 
