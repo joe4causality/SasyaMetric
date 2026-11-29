@@ -1,0 +1,42 @@
+# ---- Secrets and machine-specific settings: never commit ----
+android/keystore.properties
+android/local.properties
+*.jks
+*.keystore
+.env
+tools/android_env.sh
+
+# ---- Build outputs ----
+target/
+android/.gradle/
+android/.kotlin/
+android/**/build/
+android/app/src/main/jniLibs/
+*.apk
+*.aab
+*.so
+
+# ---- Third-party sources and binaries fetched by tools/phase2_setup.sh ----
+third_party/brush/
+third_party/brush-desktop/
+third_party/bin/
+third_party/BRUSH_DESKTOP_BIN.txt
+
+# ---- Local data: scans, models, videos, release builds, logs (see data/README.md) ----
+data/*
+!data/README.md
+
+# ---- Staging copy of the .github templates (copied into .github/ by tools/publish_github.sh) ----
+tools/github_templates/
+
+# ---- Python ----
+__pycache__/
+*.pyc
+.venv/
+
+# ---- IDEs and OS ----
+.idea/
+.vscode/
+*.iml
+.DS_Store
+.cxx/

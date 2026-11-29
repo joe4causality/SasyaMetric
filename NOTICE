@@ -1,0 +1,15 @@
+SasyaMetric
+Copyright 2026 Joe Johnson and the SasyaMetric contributors
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The on-device training engine is built from Brush (https://github.com/ArthurBrussee/brush),
+Copyright Arthur Brussee and contributors, licensed under the Apache License, Version 2.0.
+Brush is not included in this repository: tools/phase2_setup.sh downloads it at the commit in
+third_party/BRUSH_COMMIT.txt, and tools/build_train_native.sh applies the local build changes
+listed in third_party/PATCHES.md. Binaries built from this repository therefore contain Brush
+and its dependencies, each under its own license.
+
+The Android apps depend on the ARCore SDK for Android (Google) and, for the Quest app, the
+Meta Spatial SDK (Meta), which are downloaded from Maven at build time and used under their
+own terms.

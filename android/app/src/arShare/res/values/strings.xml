@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Test APK of SasyaARmetric for testers (package com.sasyaarmetric.app.test). -->
+    <string name="app_name">SasyaARmetric (test)</string>
+</resources>

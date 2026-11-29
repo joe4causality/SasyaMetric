@@ -1,0 +1,31 @@
+# PlantSplat on-device 3DGS training: a thin wrapper around Brush's `brush-process`.
+#
+# Brush pins patched wgpu / cubecl / burn revisions through [patch] sections in its workspace root, which only
+# apply to members of that workspace. tools/build_train_native.sh therefore copies this crate to
+# third_party/brush/apps/plantsplat-train and registers it as a Brush workspace member before building.
+# Edit the copy here (native/plantsplat-train), never the one inside third_party/.
+[package]
+name = "plantsplat-train"
+version = "0.1.0"
+edition.workspace = true
+license = "Apache-2.0"
+publish = false
+
+[lib]
+name = "plantsplat_train"
+crate-type = ["rlib", "cdylib"]  # cdylib = libplantsplat_train.so loaded by the Android app
+
+[[bin]]
+name = "plantsplat-train-cli"
+path = "src/bin/cli.rs"
+
+[dependencies]
+brush-process.path = "../../crates/brush-process"
+anyhow.workspace = true
+log.workspace = true
+env_logger.workspace = true
+tokio = { workspace = true, features = ["io-util", "rt", "rt-multi-thread"] }
+tokio-stream.workspace = true
+
+[target.'cfg(target_os = "android")'.dependencies]
+android_logger = "0.15.0"

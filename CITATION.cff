@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+message: "If you use SasyaMetric in your research, please cite it as below."
+type: software
+title: "SasyaMetric: on-device 3D Gaussian splatting for plant phenotyping"
+abstract: >-
+  An open-source Android app that captures a potted plant with ARCore poses, trains a 3D Gaussian
+  splatting model on the phone with the Brush engine, crops it, rescales it from a user-measured
+  reference, supports manual 3D segmentation into reusable categories, and measures height, volume,
+  surface area, convex hull and one-sided leaf area per segment and per category, entirely offline.
+authors:
+  - family-names: Johnson
+    given-names: Joe
+    affiliation: "Department of Soil and Crop Sciences, Texas A&M University"
+    email: joe4robotics@gmail.com
+  - family-names: Bagavathiannan
+    given-names: Muthukumar
+    affiliation: "Department of Soil and Crop Sciences, Texas A&M University"
+version: 0.6.1
+date-released: "2026-11-28"
+license: Apache-2.0
+repository-code: "https://github.com/joe4causality/SasyaMetric"
+keywords:
+  - 3D Gaussian splatting
+  - plant phenotyping
+  - morphological traits
+  - ARCore
+  - Android
+  - on-device computing
+  - 3D segmentation
+references:
+  - type: article
+    title: "Neural scene reconstruction and 3D spatial analysis for high-throughput phytomorphology of shoot and root structures in complex mixed-species systems"
+    authors:
+      - family-names: Johnson
+        given-names: Joe
+      - family-names: Gyawali
+        given-names: Purushottam
+      - family-names: Bagavathiannan
+        given-names: Muthukumar
+    journal: "Smart Agricultural Technology"
+    year: 2026
+    url: "https://www.sciencedirect.com/science/article/pii/S2772375526008932"
+  - type: software
+    title: "Brush: 3D reconstruction for all"
+    authors:
+      - family-names: Brussee
+        given-names: Arthur
+    repository-code: "https://github.com/ArthurBrussee/brush"
+    license: Apache-2.0

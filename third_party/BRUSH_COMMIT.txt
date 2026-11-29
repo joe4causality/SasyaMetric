@@ -1,0 +1,1 @@
+d43bd1e6b232c4d85112bdf7ad1c317b3973915e 2026-11-22 16:18:39 +0100 Bump Rust to 1.100, rerun, glam and CI actions (#566)

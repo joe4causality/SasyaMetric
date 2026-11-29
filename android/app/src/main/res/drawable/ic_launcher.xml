@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Old launcher drawable, kept as an alias of the round SasyaMetric logo. The launcher icon is now
+     @mipmap/ic_launcher (adaptive icon, made by tools/icon/build_icon.py). -->
+<bitmap xmlns:android="http://schemas.android.com/apk/res/android" android:src="@drawable/sasyametric_logo" />

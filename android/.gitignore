@@ -1,0 +1,14 @@
+.gradle/
+build/
+/local.properties
+.idea/
+*.iml
+.DS_Store
+.cxx/
+.kotlin/
+app/src/main/jniLibs/
+
+# Play upload key and its passwords (tools/build_release.sh): never commit
+keystore.properties
+*.jks
+*.keystore

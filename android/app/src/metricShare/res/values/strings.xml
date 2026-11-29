@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Test APK of SasyaMetric for testers outside Google Play (package com.sasyametric.app.test). -->
+    <string name="app_name">SasyaMetric (test)</string>
+</resources>
