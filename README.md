@@ -91,9 +91,9 @@ A frame becomes a keyframe when ARCore is tracking and the camera has moved at l
 
 ARCore returns camera-to-world poses in OpenGL camera axes. They are written as a COLMAP model (world-to-camera, OpenCV axes) and as Nerfstudio `transforms.json`:
 
-$$
-\mathbf{T}_{c\leftarrow w}=\left(\mathbf{T}^{\mathrm{GL}}_{w\leftarrow c}\,\operatorname{diag}(1,-1,-1,1)\right)^{-1}
-$$
+```math
+\mathbf{T}_{c\leftarrow w}=\left(\mathbf{T}^{\mathrm{GL}}_{w\leftarrow c}\,\mathop{\mathrm{diag}}(1,-1,-1,1)\right)^{-1}
+```
 
 ARCore's feature points seed the Gaussians. Points whose mean reprojection error exceeds 10 px are dropped.
 
@@ -117,11 +117,11 @@ The crop box is upright (ARCore's +Y is gravity), so it is defined by a centre *
 
 The viewer is a custom OpenGL ES 3.0 splat renderer (EWA projection, back-to-front blending with a 16-bit counting sort). A tap casts a ray; the picked point is where the accumulated opacity of the Gaussians along the ray first reaches 0.5, so faint floaters are passed through. With one or more references k = 1…K:
 
-$$
+```math
 s=\frac{1}{K}\sum_{k=1}^{K}\frac{D_k^{\mathrm{real}}}{\lVert \mathbf{B}_k-\mathbf{A}_k\rVert},\qquad
 \boldsymbol{\mu}'_i=s\,(\boldsymbol{\mu}_i-\mathbf{f}),\qquad
 \log\mathbf{s}'_i=\log\mathbf{s}_i+\ln s
-$$
+```
 
 where **f** is the focus point, which becomes the origin. The app warns when *s* is outside 0.8–1.25 or references disagree by more than 3 %.
 
@@ -133,9 +133,9 @@ A segment's selection starts as the Gaussians in its box (or empty without a box
 
 On a voxel grid of spacing *h* (1.5 mm by default), each segment's opacity field is
 
-$$
+```math
 O(\mathbf{x})=1-\prod_{i}\Big(1-\alpha_i\exp\!\big(-\tfrac12(\mathbf{x}-\boldsymbol{\mu}_i)^{\top}\tilde{\boldsymbol{\Sigma}}_i^{-1}(\mathbf{x}-\boldsymbol{\mu}_i)\big)\Big),
-$$
+```
 
 with each Gaussian flattened to a disk and widened by (h/2)². Voxels with O ≥ 0.5 are inside; small fragments are dropped, closed hollows are filled, and a ground plane 3 mm above the lowest point closes the unseen base. A surface nets mesh is extracted, and
 
