@@ -89,6 +89,8 @@ android {
             applicationIdSuffix = ".test"
             versionNameSuffix = "-test"
             signingConfigs.findByName("upload")?.let { signingConfig = it }
+            // Library modules (:core) only have debug and release: build "share" against their release variant.
+            matchingFallbacks += listOf("release")
         }
     }
 
